@@ -25,3 +25,7 @@ Selected repositories:
 - [b3ehive](https://github.com/weiyangzen/b3ehive)
 
 <!-- profile-readme-refresh: 2026-05-29T07:48:00+08:00 -->
+
+---
+
+<sub>License: [All Rights Reserved + No Claude Exclusion](LICENSE) (`LicenseRef-All-Rights-Reserved-No-Claude`).</sub>
